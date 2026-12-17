@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00F2FE&height=220&section=header&text=AliReza%20Bahador&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20Specialist&descAlignY=58&descSize=18" width="100%" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=800&lines=Building+Clean+%26+Scalable+Web+Apps;Designing+Interfaces+That+Feel+Right;Breaking+Things+to+Learn+How+to+Defend+Them;6%2B+Years+of+Shipping+Real+Products;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:f95c4b&height=220&section=header&text=AliReza%20Bahador&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20Specialist&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=f95c4b&center=true&vCenter=true&width=800&lines=Building+Clean+%26+Scalable+Web+Apps;Designing+Interfaces+That+Feel+Right;Breaking+Things+to+Learn+How+to+Defend+Them;6%2B+Years+of+Shipping+Real+Products;Always+Learning%2C+Always+Building" alt="Typing SVG" />
   <br/>
 
-  <a href="https://alirezabahador.ir"><img src="https://img.shields.io/badge/Portfolio-alirezabahador.ir-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=00F2FE" /></a>
+  <a href="https://alirezabahador.ir"><img src="https://img.shields.io/badge/Portfolio-alirezabahador.ir-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=f95c4b" /></a>
   <a href="mailto:info@AlirezaBahador.ir"><img src="https://img.shields.io/badge/Email-Contact%20Me-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
   <img src="https://img.shields.io/badge/Location-Mashhad%2C%20Iran-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=2E8B57" />
   <img src="https://komarev.com/ghpvc/?username=alirezabahador&label=Profile%20Views&color=0A0A0A&style=for-the-badge" alt="Profile Views" />
@@ -36,8 +36,8 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 ## 🌍 Spoken Languages
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Persian-Main-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=00F2FE" />
-  <img src="https://img.shields.io/badge/English-Main-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=00F2FE" />
+  <img src="https://img.shields.io/badge/Persian-Main-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=f95c4b" />
+  <img src="https://img.shields.io/badge/English-Main-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=f95c4b" />
   <img src="https://img.shields.io/badge/Russian-Secondary-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=888888" />
   <img src="https://img.shields.io/badge/Turkish-Secondary-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=888888" />
 </p>
@@ -178,7 +178,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 `React` `Node.js` `PostgreSQL` `Redis`
 
-[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=00F2FE)](#)
+[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=f95c4b)](#)
 
 </td>
 <td width="50%">
@@ -188,7 +188,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 `Python` `Bash` `Docker`
 
-[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=00F2FE)](#)
+[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=f95c4b)](#)
 
 </td>
 </tr>
@@ -200,7 +200,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 `Godot` `GDScript`
 
-[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=00F2FE)](#)
+[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=f95c4b)](#)
 
 </td>
 <td width="50%">
@@ -210,7 +210,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 `Figma` `TypeScript` `Tailwind`
 
-[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=00F2FE)](#)
+[![Repo](https://img.shields.io/badge/View%20Repo-0A0A0A?style=for-the-badge&logo=github&logoColor=f95c4b)](#)
 
 </td>
 </tr>
@@ -290,7 +290,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20%26%20Collab-2E8B57?style=for-the-badge&logo=statuspage&logoColor=white" />
-  <img src="https://img.shields.io/badge/Response%20Time-Within%2024h-0A0A0A?style=for-the-badge&logo=googlemessages&logoColor=00F2FE" />
+  <img src="https://img.shields.io/badge/Response%20Time-Within%2024h-0A0A0A?style=for-the-badge&logo=googlemessages&logoColor=f95c4b" />
 </div>
 
 <p align="center">
@@ -448,7 +448,7 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 ### 🤝 Let's Connect
 
 <a href="https://alirezabahador.ir">
-  <img src="https://img.shields.io/badge/Portfolio-alirezabahador.ir-00F2FE?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-alirezabahador.ir-f95c4b?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="mailto:info@AlirezaBahador.ir">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -469,6 +469,6 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 
 <br /><br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00F2FE&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=f95c4b&height=100&section=footer" />
 
 </div>
