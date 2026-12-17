@@ -8,7 +8,7 @@
   <h3>Full-Stack Developer · UI/UX Designer · Cybersecurity Specialist</h3>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=f95c4b&center=true&vCenter=true&width=820&lines=Building+Clean+%26+Scalable+Web+Apps;Designing+Interfaces+That+Feel+Right;Breaking+Things+to+Learn+How+to+Defend+Them;6%2B+Years+of+Shipping+Real+Products;Always+Learning%2C+Always+Building" alt="Professional focus" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=f95c4b&center=true&vCenter=true&width=820&lines=Engineering+Scalable+Digital+Products;Designing+Clear+Human-Centered+Interfaces;Building+With+Security+in+Mind;Six+Years+of+Continuous+Development;Turning+Complex+Ideas+Into+Practical+Solutions" alt="Professional focus" />
   </p>
 
   <p>
@@ -44,7 +44,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Professional Profile
 
 ```yaml
 name:        AliReza Bahador
@@ -57,18 +57,18 @@ languages:   Persian & English (Main) · Russian & Turkish (Secondary)
 philosophy:  Clean code, thoughtful design, security by default
 ```
 
-I'm a 22-year-old developer and designer who started programming at 16 and has been building professionally for over six years. I care deeply about the intersection of **engineering precision**, **design clarity** and **security** — from backend architecture to pixel-perfect interfaces, with an attacker's mindset baked into everything I ship.
+I am a software developer and product designer focused on building reliable digital products across the full stack. Since writing my first lines of code at 16, I have developed a multidisciplinary approach that brings together **software engineering, interface design, and cybersecurity**. My work spans backend architecture, modern web applications, user-centered experiences, and security-conscious development. I value clear thinking, deliberate execution, and solutions that remain maintainable as they grow.
 
-- 🔭 **Currently building:** Full-stack web projects, UI/UX systems & security tooling
-- 🌱 **Currently learning:** Advanced Pentesting · Active Directory Attacks · Reverse Engineering · Machine Learning · Rust
-- 💬 **Ask me about:** Web Development · UI/UX · Python · Web & Network Pentesting · System Design
-- ⚡ **Approach:** Ship fast, design deliberately, secure everything
-- 🎯 **2026–27 Goals:** CEH + eJPT/OSCP path · contributing to open-source security tooling
+- 🔭 **Building:** Full-stack applications, reusable interface systems, and practical security tools
+- 🌱 **Expanding expertise:** Advanced penetration testing · Active Directory security · Reverse engineering · Machine learning · Rust
+- 💬 **Areas of focus:** Full-stack development · UI/UX · Python · Web and network security testing · System design
+- ⚡ **Engineering principles:** Thoughtful architecture · purposeful design · security by default
+- 🎯 **2026–27 objectives:** Progress toward CEH and eJPT/OSCP-level certifications · contribute to open-source security projects
 
 
 ---
 
-## 🌍 Spoken Languages
+## 🌍 Languages
 
 <p align="left">
   <img src="https://img.shields.io/badge/Persian-Main-0A0A0A?style=flat-square&logo=googletranslate&logoColor=f95c4b" />
@@ -80,13 +80,13 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🛠️ Technical Expertise
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-**Languages**
+**Programming Languages**
 <br />
 <img src="https://img.shields.io/badge/JavaScript-f95c4b?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/TypeScript-f95c4b?style=flat-square&logo=typescript&logoColor=white" />
@@ -115,7 +115,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 </td>
 <td valign="top" width="50%">
 
-**Frontend & Mobile**
+**Frontend & Mobile Development**
 <br />
 <img src="https://img.shields.io/badge/React-f95c4b?style=flat-square&logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/Next.js-f95c4b?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -137,7 +137,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 <tr>
 <td valign="top" width="50%">
 
-**Backend & Databases**
+**Backend Development & Data Systems**
 <br />
 <img src="https://img.shields.io/badge/Node.js-f95c4b?style=flat-square&logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-f95c4b?style=flat-square&logo=express&logoColor=white" />
@@ -160,7 +160,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 </td>
 <td valign="top" width="50%">
 
-**DevOps, Cloud & Tooling**
+**DevOps, Cloud & Developer Tooling**
 <br />
 <img src="https://img.shields.io/badge/Docker-f95c4b?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Kubernetes-f95c4b?style=flat-square&logo=kubernetes&logoColor=white" />
@@ -184,7 +184,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 <tr>
 <td valign="top" colspan="2">
 
-**Game Development & Design**
+**Game Development & Digital Design**
 <br />
 <img src="https://img.shields.io/badge/Unity-f95c4b?style=flat-square&logo=unity&logoColor=white" />
 <img src="https://img.shields.io/badge/Godot-f95c4b?style=flat-square&logo=godotengine&logoColor=white" />
@@ -202,7 +202,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Selected Projects
 
 <div align="center">
 
@@ -210,8 +210,8 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 <tr>
 <td width="50%">
 
-### 🛒 Project One
-**Full-stack e-commerce platform** with real-time inventory, JWT auth, and a custom admin dashboard.
+### 🛒 Commerce Platform
+**End-to-end commerce application** featuring real-time inventory management, JWT-based authentication, and a purpose-built administration dashboard.
 
 `React` `Node.js` `PostgreSQL` `Redis`
 
@@ -220,8 +220,8 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 </td>
 <td width="50%">
 
-### 🔐 Project Two
-**Automated recon & vulnerability scanner** — chains Nmap, Nikto, and custom Python modules into one CLI.
+### 🔐 Security Automation Toolkit
+**Command-line security assessment tool** that brings together Nmap, Nikto, and custom Python modules to streamline reconnaissance and vulnerability discovery.
 
 `Python` `Bash` `Docker`
 
@@ -232,8 +232,8 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 <tr>
 <td width="50%">
 
-### 🎮 Project Three
-**2D pixel-art platformer** built solo — engine, level design, and pixel art all handcrafted.
+### 🎮 2D Game Project
+**Independently developed 2D platform game** with custom gameplay systems, level design, and handcrafted pixel-art assets.
 
 `Godot` `GDScript`
 
@@ -242,8 +242,8 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 </td>
 <td width="50%">
 
-### 🎨 Project Four
-**Design system & component library** used across multiple client projects — Figma tokens synced to code.
+### 🎨 Design System & Component Library
+**Reusable design system and component library** created for consistent product experiences, with Figma design tokens aligned with implementation.
 
 `Figma` `TypeScript` `Tailwind`
 
@@ -258,40 +258,40 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 ---
 
-## 📊 Proficiency
+## 📊 Core Competencies
 
-| Domain | Level | Progress |
+| Competency | Proficiency | Self-assessment |
 |---|---|---|
-| 🌐 **Website Development (Frontend + Backend)** | Advanced | `███████████████████░` 95% |
-| 🔗 **API Design & Integration (REST/GraphQL)** | Advanced | `██████████████████░░` 90% |
-| 🐧 **Linux, Bash & Automation** | Advanced | `██████████████████░░` 90% |
+| 🌐 **Full-Stack Web Engineering** | Advanced | `███████████████████░` 95% |
+| 🔗 **API Architecture & Integration (REST/GraphQL)** | Advanced | `██████████████████░░` 90% |
+| 🐧 **Linux Systems, Shell & Automation** | Advanced | `██████████████████░░` 90% |
 | 🛡️ **Application & Network Security** | Advanced | `█████████████████░░░` 85% |
-| 🕵️ **Web Application Penetration Testing** | Proficient | `█████████████████░░░` 85% |
+| 🕵️ **Web Application Security Testing** | Proficient | `█████████████████░░░` 85% |
 | 🎮 **Game Development** | Proficient | `█████████████████░░░` 85% |
-| 🎨 **UI/UX Design** | Intermediate | `███████████████░░░░░` 75% |
-| ☁️ **DevOps & Deployment** | Intermediate | `██████████████░░░░░░` 70% |
-| 🧬 **Reverse Engineering & Binary Analysis** | Learning | `███████████░░░░░░░░░` 55% |
-| 🤖 **Machine Learning Fundamentals** | Learning | `███████████░░░░░░░░░` 55% |
+| 🎨 **Product Design & UI/UX** | Intermediate | `███████████████░░░░░` 75% |
+| ☁️ **DevOps, Infrastructure & Deployment** | Intermediate | `██████████████░░░░░░` 70% |
+| 🧬 **Reverse Engineering & Binary Analysis** | Developing | `███████████░░░░░░░░░` 55% |
+| 🤖 **Machine Learning Fundamentals** | Developing | `███████████░░░░░░░░░` 55% |
 
 
 ---
 
-## 🧭 My Journey
+## 🧭 Development Journey
 
 | Year | Milestone |
 |:---:|---|
-| **2020** | Started coding at 16 — first "Hello World" in Python |
-| **2021** | Dove into web dev — HTML/CSS/JS, shipped first freelance site |
-| **2022** | Picked up React & Node — moved into full-stack, Figma became second home |
-| **2023** | First paid full-stack contracts — and started CTFs on TryHackMe |
-| **2024** | Expanded into game dev (Godot) and deepened web exploitation skills |
-| **2025** | Pentesting with Burp Suite, Metasploit & HTB — Active Directory, privilege escalation |
-| **2026** | Age 22 — chasing CEH & OSCP path, exploring ML, building bigger & better things |
+| **2020** | Began programming at 16, starting with the first Python "Hello, World" program |
+| **2021** | Built a foundation in web technologies and delivered the first freelance website |
+| **2022** | Expanded into React and Node.js, moving toward full-stack engineering and systematic interface design |
+| **2023** | Took on paid full-stack development projects and began structured cybersecurity practice through CTFs |
+| **2024** | Explored game development with Godot while advancing practical web security skills |
+| **2025** | Advanced hands-on security practice with Burp Suite, Metasploit, Hack The Box, Active Directory, and privilege escalation |
+| **2026** | Focused on professional security certifications, machine learning, and increasingly ambitious software projects |
 
 
 ---
 
-## 🖥️ My Setup
+## 🖥️ Development Environment
 
 <table>
 <tr>
@@ -321,40 +321,40 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 ---
 
-## 🟢 Availability
+## 🟢 Professional Availability
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20%26%20Collab-f95c4b?style=flat-square&logo=statuspage&logoColor=white" />
-  <img src="https://img.shields.io/badge/Response%20Time-Within%2024h-0A0A0A?style=flat-square&logo=googlemessages&logoColor=f95c4b" />
+  <img src="https://img.shields.io/badge/Status-Available%20for%20Freelance%20%26%20Collaboration-f95c4b?style=flat-square&logo=statuspage&logoColor=white" />
+  <img src="https://img.shields.io/badge/Response%20Time-Within%2024%20Hours-0A0A0A?style=flat-square&logo=googlemessages&logoColor=f95c4b" />
 </div>
 
 <p align="center">
-Have a project, a security audit, a bug bounty, or just want to talk shop? My inbox is open.
+I welcome opportunities involving software development, product design, and authorized security assessments. For project inquiries, collaborations, or professional discussions, please get in touch.
 </p>
 
 
 ---
 
-## ⚡ Fun Facts
+## ⚡ Beyond the Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-- ☕ Runs on coffee and dark-mode IDEs
-- ⌨️ Mechanical keyboard enthusiast
-- 🌙 Most productive between 11 PM – 3 AM
-- 🧩 Solves at least one CTF box a week
-- 🎧 Can't code without lo-fi or synthwave playing
+- ☕ A strong preference for coffee and focused, dark-mode workspaces
+- ⌨️ Interested in mechanical keyboards and refined developer workflows
+- 🌙 Often finds deep-focus time late in the evening
+- 🧩 Maintains hands-on security practice through CTF challenges
+- 🎧 Prefers lo-fi and synthwave during focused work
 
 </td>
 <td width="50%" valign="top">
 
-- 🥇 First "real" project shipped at 16
-- 🐛 Genuinely enjoys hunting bugs (the security kind and the code kind)
-- 📚 Currently reading up on offensive Python tooling
-- 🕹️ Builds small games to unwind between client work
-- 🌱 Believes the best code is the code you can delete later
+- 🥇 Delivered an early independent software project at 16
+- 🐛 Enjoys debugging software and investigating security weaknesses
+- 📚 Continues exploring Python tooling for security research
+- 🕹️ Uses small game projects as a creative outlet
+- 🌱 Values simplicity: the strongest solution is often the one with less unnecessary complexity
 
 </td>
 </tr>
@@ -363,20 +363,20 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 
 ---
 
-## 🛡️ Cybersecurity & Ethical Hacking
+## 🛡️ Cybersecurity & Security Engineering
 
-**Methodology & Standards**
-- Reconnaissance → Scanning → Enumeration → Exploitation → Post-Exploitation → Reporting
-- PTES, OWASP Testing Guide, OWASP Top 10, OWASP API Security Top 10 & ASVS
-- MITRE ATT&CK, Cyber Kill Chain & threat modeling (STRIDE, DREAD)
-- Vulnerability scoring & classification with CVSS, CWE and CVE
-- Responsible disclosure & clear, reproducible, business-oriented reporting
+**Assessment Methodologies & Standards**
+- Security assessment lifecycle: reconnaissance, scanning, enumeration, controlled validation, impact analysis, and reporting
+- Reference frameworks: PTES, OWASP Web Security Testing Guide, OWASP Top 10, OWASP API Security Top 10, and ASVS
+- Adversary behavior and threat modeling: MITRE ATT&CK, Cyber Kill Chain, STRIDE, and DREAD
+- Vulnerability classification and prioritization using CVSS, CWE, and CVE
+- Responsible disclosure supported by clear, reproducible findings and risk-focused technical reports
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-**Web & API Security**
+**Web Application & API Security**
 - Injection: SQLi, NoSQLi, Command Injection, SSTI, XXE, LDAP
 - XSS (Reflected / Stored / DOM), CSRF, CORS & CSP misconfigurations
 - SSRF, IDOR / BOLA, Broken Access Control, Business Logic flaws
@@ -385,20 +385,20 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 - API testing (REST / GraphQL), rate-limit & mass-assignment abuse
 - Tools: Burp Suite, OWASP ZAP, sqlmap, ffuf, Gobuster, Nuclei, Nikto, wfuzz
 
-**Network & Infrastructure**
+**Network & Infrastructure Security**
 - TCP/IP, DNS, SMB, SSH, FTP, SMTP & common service exploitation
 - Port scanning, service enumeration & traffic analysis
 - MITM, ARP/DNS spoofing & sniffing (lab environments)
 - Firewalls, IDS/IPS, VPN & segmentation fundamentals
 - Tools: Nmap, Masscan, Wireshark, tcpdump, Bettercap, Netcat, Responder
 
-**Active Directory & Post-Exploitation**
+**Identity Infrastructure & Post-Exploitation**
 - AD enumeration, Kerberoasting, AS-REP roasting, pass-the-hash / ticket
 - Lateral movement, pivoting & tunneling (Chisel, Ligolo, SSH)
 - Linux & Windows privilege escalation (LinPEAS, WinPEAS, GTFOBins)
 - Tools: Metasploit, BloodHound, Impacket, NetExec, Mimikatz, Evil-WinRM
 
-**Password & Cryptography**
+**Password Security & Cryptographic Foundations**
 - Hash cracking, password auditing & wordlist generation
 - TLS/SSL, PKI, hashing, symmetric & asymmetric crypto fundamentals
 - Tools: Hashcat, John the Ripper, Hydra, CyberChef, OpenSSL
@@ -406,36 +406,36 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 </td>
 <td valign="top" width="50%">
 
-**Reverse Engineering & Binary Exploitation**
+**Reverse Engineering & Binary Analysis**
 - Static & dynamic analysis, debugging, disassembly
 - Buffer overflows, ROP & format string basics
 - Tools: Ghidra, GDB (pwndbg), radare2, pwntools, Binwalk, strings
 
-**Wireless, OSINT & Social Engineering Awareness**
+**Wireless Security, OSINT & Social Engineering Awareness**
 - Wi-Fi security assessment (WPA2/WPA3 attack surface, in lab)
 - OSINT & attack-surface mapping (Shodan, Maltego, theHarvester, Amass, Sherlock)
 - Phishing simulation & awareness (authorized engagements)
 
-**Digital Forensics & Blue Team**
+**Digital Forensics & Defensive Security**
 - Log analysis, incident response & threat hunting basics
 - Memory & disk forensics (Volatility, Autopsy)
 - SIEM / IDS: Wazuh, Splunk, Suricata, Snort, Security Onion
 
-**Cloud, Container & DevSecOps**
+**Cloud, Container Security & DevSecOps**
 - AWS IAM, S3 & misconfiguration auditing (ScoutSuite, Prowler)
 - Docker & Kubernetes security basics, image scanning (Trivy)
 - SAST / DAST / SCA in CI/CD (Semgrep, Snyk, OWASP Dependency-Check)
 - Secrets management, least privilege & zero-trust principles
 
-**Secure Development**
+**Application Security & Secure Development**
 - Input validation, output encoding, secure auth & session management
 - Hardening for Linux servers, Nginx & web stacks
 - Secure code review & dependency auditing
 
-**Practice Platforms**
+**Hands-on Learning Platforms**
 - TryHackMe · Hack The Box · PortSwigger Web Security Academy · OverTheWire · PicoCTF
 
-**Certifications & Studying**
+**Certifications & Professional Development**
 - 🎯 CEH (Certified Ethical Hacker) — in progress
 - 🎯 eJPT → OSCP / PNPT — planned
 - 🎯 CompTIA Security+ — planned
@@ -465,23 +465,23 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Current Priorities
 
-| Current priorities |
+| Strategic focus areas |
 |---|
-| Building full-stack web applications (React/Next + Node) |
-| Refining UI/UX design systems |
-| Deepening web, network & Active Directory pentesting |
-| Working toward CEH and hands-on pentest certifications |
-| Learning reverse engineering & binary exploitation |
-| Exploring machine learning integrations |
-| Picking up Rust for systems-level side projects |
+| Engineering full-stack applications with React, Next.js, and Node.js |
+| Developing scalable, consistent UI/UX systems |
+| Advancing practical expertise in web, network, and Active Directory security testing |
+| Preparing for recognized cybersecurity certifications and practical assessments |
+| Studying reverse engineering and binary analysis |
+| Exploring applied machine learning integrations |
+| Applying Rust to systems-oriented projects |
 
 ---
 
 <div align="center">
 
-### 🤝 Let's Connect
+### 🤝 Professional Contact
 
 <a href="https://alirezabahador.ir">
   <img src="https://img.shields.io/badge/Portfolio-alirezabahador.ir-f95c4b?style=flat-square&logo=googlechrome&logoColor=white" />
@@ -501,7 +501,7 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 
 <br /><br />
 
-<i>"Design with intent. Build with precision. Secure by default."</i>
+<i>"Think clearly. Engineer deliberately. Build securely."</i>
 
 <br /><br />
 
@@ -513,5 +513,5 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=f95c4b&height=3&section=footer" width="100%" />
-  <sub>DESIGN WITH INTENT · BUILD WITH PRECISION · SECURE BY DEFAULT</sub>
+  <sub>ENGINEERING · DESIGN · SECURITY</sub>
 </div>
