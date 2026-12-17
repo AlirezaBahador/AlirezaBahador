@@ -10,6 +10,25 @@
 </div>
 <br/>
 
+## Navigation
+
+<p align="center">
+  <a href="#-about-me">About</a> ·
+  <a href="#-spoken-languages">Languages</a> ·
+  <a href="#️-technical-arsenal">Technical Skills</a> ·
+  <a href="#-featured-projects">Projects</a> ·
+  <a href="#-proficiency">Proficiency</a> ·
+  <a href="#-my-journey">Journey</a> ·
+  <a href="#️-my-setup">Setup</a> ·
+  <a href="#-availability">Availability</a> ·
+  <a href="#-fun-facts">Fun Facts</a> ·
+  <a href="#️-cybersecurity--ethical-hacking">Cybersecurity</a> ·
+  <a href="#-current-focus">Current Focus</a> ·
+  <a href="#-lets-connect">Connect</a>
+</p>
+
+---
+
 ## 👨‍💻 About Me
 
 ```yaml
@@ -61,7 +80,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 <img src="https://img.shields.io/badge/C++-f95c4b?style=for-the-badge&logo=cplusplus&logoColor=white" />
 <img src="https://img.shields.io/badge/C%23-f95c4b?style=for-the-badge&logo=csharp&logoColor=white" />
 <img src="https://img.shields.io/badge/Go-f95c4b?style=for-the-badge&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-f95c4b?style=for-the-badge&logo=rust&logoColor=white" />
 <img src="https://img.shields.io/badge/Swift-f95c4b?style=for-the-badge&logo=swift&logoColor=white" />
 <img src="https://img.shields.io/badge/Kotlin-f95c4b?style=for-the-badge&logo=kotlin&logoColor=white" />
 <img src="https://img.shields.io/badge/Dart-f95c4b?style=for-the-badge&logo=dart&logoColor=white" />
@@ -82,7 +101,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 **Frontend & Mobile**
 <br />
 <img src="https://img.shields.io/badge/React-f95c4b?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-f95c4b?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Vue.js-f95c4b?style=for-the-badge&logo=vuedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Nuxt.js-f95c4b?style=for-the-badge&logo=nuxtdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Angular-f95c4b?style=for-the-badge&logo=angular&logoColor=white" />
@@ -104,12 +123,12 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 **Backend & Databases**
 <br />
 <img src="https://img.shields.io/badge/Node.js-f95c4b?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-f95c4b?style=for-the-badge&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/NestJS-f95c4b?style=for-the-badge&logo=nestjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Laravel-f95c4b?style=for-the-badge&logo=laravel&logoColor=white" />
 <img src="https://img.shields.io/badge/Django-f95c4b?style=for-the-badge&logo=django&logoColor=white" />
 <img src="https://img.shields.io/badge/FastAPI-f95c4b?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/Flask-f95c4b?style=for-the-badge&logo=flask&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring%20Boot-f95c4b?style=for-the-badge&logo=springboot&logoColor=white" />
 <img src="https://img.shields.io/badge/.NET-f95c4b?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-f95c4b?style=for-the-badge&logo=mysql&logoColor=white" />
@@ -137,7 +156,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 <img src="https://img.shields.io/badge/AWS-f95c4b?style=for-the-badge&logo=amazonaws&logoColor=white" />
 <img src="https://img.shields.io/badge/Google%20Cloud-f95c4b?style=for-the-badge&logo=googlecloud&logoColor=white" />
 <img src="https://img.shields.io/badge/Cloudflare-f95c4b?style=for-the-badge&logo=cloudflare&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-f95c4b?style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/Prometheus-f95c4b?style=for-the-badge&logo=prometheus&logoColor=white" />
 <img src="https://img.shields.io/badge/Grafana-f95c4b?style=for-the-badge&logo=grafana&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-f95c4b?style=for-the-badge&logo=linux&logoColor=black" />
@@ -150,7 +169,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 **Game Development & Design**
 <br />
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
+<img src="https://img.shields.io/badge/Unity-f95c4b?style=for-the-badge&logo=unity&logoColor=white" />
 <img src="https://img.shields.io/badge/Godot-f95c4b?style=for-the-badge&logo=godotengine&logoColor=white" />
 <img src="https://img.shields.io/badge/Unreal%20Engine-f95c4b?style=for-the-badge&logo=unrealengine&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-f95c4b?style=for-the-badge&logo=figma&logoColor=white" />
@@ -239,21 +258,15 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 ## 🧭 My Journey
 
-```text
-2020 ─┬─ Started coding at 16 — first "Hello World" in Python
-      │
-2021 ─┼─ Dove into web dev — HTML/CSS/JS, shipped first freelance site
-      │
-2022 ─┼─ Picked up React & Node — moved into full-stack, Figma became second home
-      │
-2023 ─┼─ First paid full-stack contracts — and started CTFs on TryHackMe
-      │
-2024 ─┼─ Expanded into game dev (Godot) and deepened web exploitation skills
-      │
-2025 ─┼─ Pentesting with Burp Suite, Metasploit & HTB — Active Directory, privilege escalation
-      │
-2026 ─┴─ Age 22 — chasing CEH & OSCP path, exploring ML, building bigger & better things
-```
+| Year | Milestone |
+|:---:|---|
+| **2020** | Started coding at 16 — first "Hello World" in Python |
+| **2021** | Dove into web dev — HTML/CSS/JS, shipped first freelance site |
+| **2022** | Picked up React & Node — moved into full-stack, Figma became second home |
+| **2023** | First paid full-stack contracts — and started CTFs on TryHackMe |
+| **2024** | Expanded into game dev (Godot) and deepened web exploitation skills |
+| **2025** | Pentesting with Burp Suite, Metasploit & HTB — Active Directory, privilege escalation |
+| **2026** | Age 22 — chasing CEH & OSCP path, exploring ML, building bigger & better things |
 
 ---
 
@@ -415,12 +428,12 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
   <img src="https://img.shields.io/badge/Nmap-f95c4b?style=for-the-badge&logo=nmap&logoColor=white" />
   <img src="https://img.shields.io/badge/Metasploit-f95c4b?style=for-the-badge&logo=metasploit&logoColor=white" />
   <img src="https://img.shields.io/badge/Burp%20Suite-f95c4b?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-f95c4b?style=for-the-badge&logo=owasp&logoColor=white" />
   <img src="https://img.shields.io/badge/Ghidra-f95c4b?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Hashcat-f95c4b?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SQLMap-f95c4b?style=for-the-badge" />
   <img src="https://img.shields.io/badge/BloodHound-f95c4b?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Splunk-f95c4b?style=for-the-badge&logo=splunk&logoColor=white" />
   <img src="https://img.shields.io/badge/Hack%20The%20Box-f95c4b?style=for-the-badge&logo=hackthebox&logoColor=black" />
   <img src="https://img.shields.io/badge/TryHackMe-f95c4b?style=for-the-badge&logo=tryhackme&logoColor=white" />
 </p>
@@ -429,17 +442,15 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 
 ## 🎯 Current Focus
 
-```text
-┌─────────────────────────────────────────────────────────────┐
-│  → Building full-stack web applications (React/Next + Node) │
-│  → Refining UI/UX design systems                            │
-│  → Deepening web, network & Active Directory pentesting     │
-│  → Working toward CEH and hands-on pentest certifications   │
-│  → Learning reverse engineering & binary exploitation       │
-│  → Exploring machine learning integrations                  │
-│  → Picking up Rust for systems-level side projects          │
-└─────────────────────────────────────────────────────────────┘
-```
+| Current priorities |
+|---|
+| Building full-stack web applications (React/Next + Node) |
+| Refining UI/UX design systems |
+| Deepening web, network & Active Directory pentesting |
+| Working toward CEH and hands-on pentest certifications |
+| Learning reverse engineering & binary exploitation |
+| Exploring machine learning integrations |
+| Picking up Rust for systems-level side projects |
 
 ---
 
