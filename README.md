@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:f95c4b&height=220&section=header&text=AliReza%20Bahador&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20Specialist&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f95c4b,50:f95c4b,100:f95c4b&height=220&section=header&text=AliReza%20Bahador&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Cybersecurity%20Specialist&descAlignY=58&descSize=18" width="100%" />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=f95c4b&center=true&vCenter=true&width=800&lines=Building+Clean+%26+Scalable+Web+Apps;Designing+Interfaces+That+Feel+Right;Breaking+Things+to+Learn+How+to+Defend+Them;6%2B+Years+of+Shipping+Real+Products;Always+Learning%2C+Always+Building" alt="Typing SVG" />
   <br/>
 
   <a href="https://alirezabahador.ir"><img src="https://img.shields.io/badge/Portfolio-alirezabahador.ir-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=f95c4b" /></a>
-  <a href="mailto:info@AlirezaBahador.ir"><img src="https://img.shields.io/badge/Email-Contact%20Me-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-  <img src="https://img.shields.io/badge/Location-Mashhad%2C%20Iran-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=2E8B57" />
+  <a href="mailto:info@AlirezaBahador.ir"><img src="https://img.shields.io/badge/Email-Contact%20Me-0A0A0A?style=for-the-badge&logo=gmail&logoColor=f95c4b" /></a>
+  <img src="https://img.shields.io/badge/Location-Mashhad%2C%20Iran-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=f95c4b" />
   <img src="https://komarev.com/ghpvc/?username=alirezabahador&label=Profile%20Views&color=0A0A0A&style=for-the-badge" alt="Profile Views" />
 </div>
 <br/>
@@ -38,8 +38,8 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 <p align="left">
   <img src="https://img.shields.io/badge/Persian-Main-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=f95c4b" />
   <img src="https://img.shields.io/badge/English-Main-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=f95c4b" />
-  <img src="https://img.shields.io/badge/Russian-Secondary-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=888888" />
-  <img src="https://img.shields.io/badge/Turkish-Secondary-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=888888" />
+  <img src="https://img.shields.io/badge/Russian-Secondary-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=f95c4b" />
+  <img src="https://img.shields.io/badge/Turkish-Secondary-0A0A0A?style=for-the-badge&logo=googletranslate&logoColor=f95c4b" />
 </p>
 
 ---
@@ -52,49 +52,49 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 **Languages**
 <br />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-f95c4b?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-f95c4b?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-f95c4b?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-f95c4b?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-f95c4b?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C-f95c4b?style=for-the-badge&logo=c&logoColor=black" />
+<img src="https://img.shields.io/badge/C++-f95c4b?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-f95c4b?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-f95c4b?style=for-the-badge&logo=go&logoColor=white" />
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" />
-<img src="https://img.shields.io/badge/Perl-39457E?style=for-the-badge&logo=perl&logoColor=white" />
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-<img src="https://img.shields.io/badge/Assembly-x86-6E4C13?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+<img src="https://img.shields.io/badge/Swift-f95c4b?style=for-the-badge&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/Kotlin-f95c4b?style=for-the-badge&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-f95c4b?style=for-the-badge&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/Ruby-f95c4b?style=for-the-badge&logo=ruby&logoColor=white" />
+<img src="https://img.shields.io/badge/Perl-f95c4b?style=for-the-badge&logo=perl&logoColor=white" />
+<img src="https://img.shields.io/badge/R-f95c4b?style=for-the-badge&logo=r&logoColor=white" />
+<img src="https://img.shields.io/badge/Lua-f95c4b?style=for-the-badge&logo=lua&logoColor=white" />
+<img src="https://img.shields.io/badge/Solidity-f95c4b?style=for-the-badge&logo=solidity&logoColor=white" />
+<img src="https://img.shields.io/badge/Assembly-x86-f95c4b?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Bash-f95c4b?style=for-the-badge&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/PowerShell-f95c4b?style=for-the-badge&logo=powershell&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-f95c4b?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/GraphQL-f95c4b?style=for-the-badge&logo=graphql&logoColor=white" />
 
 </td>
 <td valign="top" width="50%">
 
 **Frontend & Mobile**
 <br />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/React-f95c4b?style=for-the-badge&logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />
-<img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Vue.js-f95c4b?style=for-the-badge&logo=vuedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Nuxt.js-f95c4b?style=for-the-badge&logo=nuxtdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Angular-f95c4b?style=for-the-badge&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/Svelte-f95c4b?style=for-the-badge&logo=svelte&logoColor=white" />
+<img src="https://img.shields.io/badge/Astro-f95c4b?style=for-the-badge&logo=astro&logoColor=white" />
+<img src="https://img.shields.io/badge/Redux-f95c4b?style=for-the-badge&logo=redux&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-f95c4b?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/SASS-f95c4b?style=for-the-badge&logo=sass&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-f95c4b?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-f95c4b?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Flutter-f95c4b?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/React%20Native-f95c4b?style=for-the-badge&logo=react&logoColor=f95c4b" />
 
 </td>
 </tr>
@@ -103,45 +103,45 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 
 **Backend & Databases**
 <br />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-f95c4b?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/NestJS-f95c4b?style=for-the-badge&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel-f95c4b?style=for-the-badge&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-f95c4b?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-f95c4b?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Boot-f95c4b?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-f95c4b?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-f95c4b?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-f95c4b?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-f95c4b?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-f95c4b?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-f95c4b?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Elasticsearch-f95c4b?style=for-the-badge&logo=elasticsearch&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-f95c4b?style=for-the-badge&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/Supabase-f95c4b?style=for-the-badge&logo=supabase&logoColor=white" />
 
 </td>
 <td valign="top" width="50%">
 
 **DevOps, Cloud & Tooling**
 <br />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-f95c4b?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-f95c4b?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Terraform-f95c4b?style=for-the-badge&logo=terraform&logoColor=white" />
+<img src="https://img.shields.io/badge/Ansible-f95c4b?style=for-the-badge&logo=ansible&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-f95c4b?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-f95c4b?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-f95c4b?style=for-the-badge&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/Nginx-f95c4b?style=for-the-badge&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-f95c4b?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Cloud-f95c4b?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloudflare-f95c4b?style=for-the-badge&logo=cloudflare&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Prometheus-f95c4b?style=for-the-badge&logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-f95c4b?style=for-the-badge&logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-f95c4b?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Postman-f95c4b?style=for-the-badge&logo=postman&logoColor=white" />
 
 </td>
 </tr>
@@ -151,13 +151,13 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 **Game Development & Design**
 <br />
 <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
-<img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
-<img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=adobexd&logoColor=FF61F6" />
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
-<img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
+<img src="https://img.shields.io/badge/Godot-f95c4b?style=for-the-badge&logo=godotengine&logoColor=white" />
+<img src="https://img.shields.io/badge/Unreal%20Engine-f95c4b?style=for-the-badge&logo=unrealengine&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-f95c4b?style=for-the-badge&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/Adobe%20XD-f95c4b?style=for-the-badge&logo=adobexd&logoColor=f95c4b" />
+<img src="https://img.shields.io/badge/Photoshop-f95c4b?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
+<img src="https://img.shields.io/badge/Illustrator-f95c4b?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
+<img src="https://img.shields.io/badge/Blender-f95c4b?style=for-the-badge&logo=blender&logoColor=white" />
 
 </td>
 </tr>
@@ -289,7 +289,7 @@ I'm a 22-year-old developer and designer who started programming at 16 and has b
 ## 🟢 Availability
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20%26%20Collab-2E8B57?style=for-the-badge&logo=statuspage&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20%26%20Collab-f95c4b?style=for-the-badge&logo=statuspage&logoColor=white" />
   <img src="https://img.shields.io/badge/Response%20Time-Within%2024h-0A0A0A?style=for-the-badge&logo=googlemessages&logoColor=f95c4b" />
 </div>
 
@@ -409,20 +409,20 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
 </table>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Parrot%20OS-15E0ED?style=for-the-badge&logo=parrotsecurity&logoColor=black" />
-  <img src="https://img.shields.io/badge/Wireshark-167EBA?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-f95c4b?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Parrot%20OS-f95c4b?style=for-the-badge&logo=parrotsecurity&logoColor=black" />
+  <img src="https://img.shields.io/badge/Wireshark-f95c4b?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-f95c4b?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-f95c4b?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-f95c4b?style=for-the-badge&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/OWASP%20ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ghidra-8B0000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Hashcat-3C3C3C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQLMap-B22222?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BloodHound-DC143C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ghidra-f95c4b?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hashcat-f95c4b?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQLMap-f95c4b?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BloodHound-f95c4b?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" />
-  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hack%20The%20Box-f95c4b?style=for-the-badge&logo=hackthebox&logoColor=black" />
+  <img src="https://img.shields.io/badge/TryHackMe-f95c4b?style=for-the-badge&logo=tryhackme&logoColor=white" />
 </p>
 
 ---
@@ -451,16 +451,16 @@ Have a project, a security audit, a bug bounty, or just want to talk shop? My in
   <img src="https://img.shields.io/badge/Portfolio-alirezabahador.ir-f95c4b?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="mailto:info@AlirezaBahador.ir">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-f95c4b?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="#">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-f95c4b?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="#">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram-f95c4b?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 <a href="#">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-f95c4b?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 <br /><br />
