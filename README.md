@@ -5,10 +5,10 @@
   <br/>
 
   <h1>AliReza Bahador</h1>
-  <h3>Full-Stack Developer · UI/UX Designer · Cybersecurity Specialist</h3>
+  <h3>Software Developer · Full-Stack Engineer · Technology Enthusiast</h3>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=f95c4b&center=true&vCenter=true&width=820&lines=Engineering+Scalable+Digital+Products;Designing+Clear+Human-Centered+Interfaces;Building+With+Security+in+Mind;Six+Years+of+Continuous+Development;Turning+Complex+Ideas+Into+Practical+Solutions" alt="Professional focus" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=f95c4b&center=true&vCenter=true&width=820&lines=Software+Engineering+and+Infrastructure;Building+Full-Stack+Applications;Designing+Digital+Experiences;Exploring+Cybersecurity+and+Systems;Turning+Ideas+Into+Reliable+Solutions" alt="Professional focus" />
   </p>
 
   <p>
@@ -48,22 +48,22 @@
 
 ```yaml
 name:        AliReza Bahador
-age:         22
-role:        Full-Stack Developer, UI/UX Designer & Security Enthusiast
+role:        Software Developer · Full-Stack Engineer · Technology Enthusiast
 location:    Mashhad, Iran
-experience:  6+ years (started at 16)
-focus:       Web Development · Game Development · UI/UX · Offensive & Defensive Security
-languages:   Persian & English (Main) · Russian & Turkish (Secondary)
-philosophy:  Clean code, thoughtful design, security by default
+experience:  Programming journey began in 2014
+focus:       Software Engineering · Full-Stack Development · Cybersecurity · Systems · UI/UX · Game Development
+philosophy:  Continuous learning, thoughtful engineering, practical solutions
 ```
 
-I am a software developer and product designer focused on building reliable digital products across the full stack. Since writing my first lines of code at 16, I have developed a multidisciplinary approach that brings together **software engineering, interface design, and cybersecurity**. My work spans backend architecture, modern web applications, user-centered experiences, and security-conscious development. I value clear thinking, deliberate execution, and solutions that remain maintainable as they grow.
+I work across software development, infrastructure, and digital design, combining technical knowledge with creative thinking to build reliable, meaningful, and scalable solutions. My programming journey began in 2014 with Python and gradually expanded into web development, software engineering, and infrastructure. Over time, I have explored multiple areas of technology, continuously developing a practical and multidisciplinary engineering perspective.
 
-- 🔭 **Building:** Full-stack applications, reusable interface systems, and practical security tools
-- 🌱 **Expanding expertise:** Advanced penetration testing · Active Directory security · Reverse engineering · Machine learning · Rust
-- 💬 **Areas of focus:** Full-stack development · UI/UX · Python · Web and network security testing · System design
+My experience spans full-stack development, backend systems, game development, cybersecurity, and UI/UX design. I enjoy connecting engineering with design to create useful digital products that balance functionality, performance, and usability.
+
+- 🔭 **Building:** Software solutions, full-stack applications, and practical digital products
+- 🌱 **Expanding expertise:** Software architecture · Infrastructure engineering · Cybersecurity · Rust · Machine learning
+- 💬 **Areas of focus:** Software engineering · Full-stack development · Python · Cybersecurity · Networking · UI/UX
 - ⚡ **Engineering principles:** Thoughtful architecture · purposeful design · security by default
-- 🎯 **2026–27 objectives:** Progress toward CEH and eJPT/OSCP-level certifications · contribute to open-source security projects
+- 🎯 **Current direction:** Strengthening software engineering foundations, exploring advanced technologies, and building more capable digital products
 
 
 ---
@@ -278,16 +278,23 @@ I am a software developer and product designer focused on building reliable digi
 
 ## 🧭 Development Journey
 
+A continuous path from first experiments with code to broader work across software engineering, infrastructure, security, and digital product design.
+
 | Year | Milestone |
 |:---:|---|
-| **2020** | Began programming at 16, starting with the first Python "Hello, World" program |
-| **2021** | Built a foundation in web technologies and delivered the first freelance website |
-| **2022** | Expanded into React and Node.js, moving toward full-stack engineering and systematic interface design |
-| **2023** | Took on paid full-stack development projects and began structured cybersecurity practice through CTFs |
-| **2024** | Explored game development with Godot while advancing practical web security skills |
-| **2025** | Advanced hands-on security practice with Burp Suite, Metasploit, Hack The Box, Active Directory, and privilege escalation |
-| **2026** | Focused on professional security certifications, machine learning, and increasingly ambitious software projects |
-
+| **2026** | **Software Engineering — Scalable Systems & Infrastructure.** Focused on software architecture, maintainability, performance, and security while designing and developing digital solutions. |
+| **2025** | **Advanced Development — Rust & Machine Learning.** Explored Rust and modern programming concepts, studied machine learning fundamentals, and continued strengthening Python through automation, application development, and scripting. |
+| **2024** | **Security Engineering — Penetration Testing.** Expanded practical knowledge of web and network security, explored Burp Suite and ethical hacking, and developed a stronger understanding of application security. |
+| — | **Cybersecurity — Networking & System Security.** Studied network traffic analysis, Linux, IT security, and modern communication systems; explored security concepts and common attack patterns. |
+| — | **Linux & DevOps — Infrastructure Engineering.** Gained experience with Linux environments, command-line development, server administration, deployment workflows, and infrastructure organization. |
+| — | **UI/UX Design — Digital Product Design.** Explored user-centered design principles, interaction patterns, and methods for improving usability; worked with typography, color systems, spacing, and reusable components. |
+| **2020** | **MTA:SA — Multiplayer Game Development.** Explored client-side and server-side programming and learned how different game components communicate; developed gameplay mechanics, interactive features, and custom systems for roleplay environments. |
+| **2019** | **Full-Stack Development — Building Complete Applications.** Combined frontend and backend technologies to develop complete web applications; worked with Git and GitHub, REST APIs, database integration, and application architecture. |
+| **2018** | **Backend Development — Python & Databases.** Deepened knowledge of Python for server-side development and explored database structures, relational data, and data management; learned SQL fundamentals and REST API development. |
+| **2017** | **JavaScript — Interactive Frontend Development.** Improved JavaScript fundamentals, including functions, objects, arrays, and event-driven behavior; explored DOM manipulation and interactive components for websites. |
+| **2016** | **HTML & CSS — Introduction to Web Development.** Learned how to structure web pages, style layouts, create responsive interfaces, and build page layouts; explored CSS styling, selectors, positioning, typography, colors, and layout techniques. |
+| **2015** | **Python — Programming Foundations.** Explored object-oriented programming and core concepts such as variables, operators, methods, and reusable components; studied data structures including lists, dictionaries, tuples, and sets. |
+| **2014** | **Python — First Programming Experience.** Began the programming journey by exploring basic programming concepts and writing the first lines of code through Python exercises. |
 
 ---
 
